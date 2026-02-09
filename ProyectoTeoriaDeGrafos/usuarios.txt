@@ -1,0 +1,8 @@
+admin|Administrador|Sistema|admin|ADMIN|
+a|a|a|a|USER|b,c,charly,gal
+b|b|b|b|USER|a,charly
+c|c|c|c|USER|a
+charly|charlot|tierra|1|USER|a,b,jhadith
+jhadith|jhadith|noboa|1|USER|charly
+gal|liki|liki|1|USER|a
+j|j|j|j|USER|
